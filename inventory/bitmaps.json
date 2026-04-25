@@ -1,0 +1,3 @@
+{
+    "hydroponicplanter": { "type": "ahk", "str": "ptr := Gdip_CreateBitmap(41,10), pGraphics := Gdip_GraphicsFromImage(bitmaps['toppollenfill']), Gdip_GraphicsClear(pGraphics, 0xff121517), Gdip_DeleteGraphics(pGraphics)"}
+}
